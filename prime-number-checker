@@ -1,0 +1,33 @@
+# 🔢 Prime Number Checker (C)
+
+A simple C program to check whether a given number is a prime number or not.
+
+---
+
+## 📌 About the Project
+
+This project demonstrates how to:
+- Take user input in C
+- Use loops and conditions
+- Apply basic logic to check for prime numbers
+- Optimize code using √n method
+
+---
+
+## 🚀 Features
+
+✅ Checks if a number is prime  
+✅ Optimized algorithm (√n approach)  
+✅ Beginner-friendly code  
+✅ Fast and efficient  
+
+---
+
+## 🛠️ Technologies Used
+
+- C Programming
+- GCC Compiler (or any C compiler)
+
+---
+
+## 📂 Project Structure
